@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulador de Admisión UCE</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="timer" id="timer">90:00</div>
+
+<div class="container">
+<h1>Simulador de Ingreso - Universidad Central del Ecuador</h1>
+
+<div class="card">
+<label>Nombre del estudiante</label>
+<input type="text" id="nombre" placeholder="Ingrese su nombre completo">
+</div>
+
+<form id="examen"></form>
+
+<div class="actions">
+<button onclick="calificar()">Finalizar Examen</button>
+</div>
+
+<div id="resultado"></div>
+</div>
+
+<script src="js/preguntas.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
